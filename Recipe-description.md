@@ -1,5 +1,3 @@
-# Recipe description
-
 The recipe is used to create binary software packages.
 The creation process includes the following sequence of actions:
 
