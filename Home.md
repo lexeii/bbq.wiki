@@ -1,4 +1,4 @@
-![BBQ icon](https://raw.githubusercontent.com/lexeii/bbq/master/bbq64.png) Welcome to the BBQ wiki!
+Welcome to the BBQ wiki!
 
 Here you will find the following topics:
 
